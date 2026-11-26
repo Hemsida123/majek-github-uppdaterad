@@ -1,0 +1,49 @@
+MAJEK – UPPDATERING EFTER KUNDENS GENOMGÅNG
+26 november 2026
+
+KLAR FÖR GRANSKNING
+Den befintliga vita/turkosa designen är bevarad. Startsida, tjänster, referensprojekt, kompetens, företagsuppgifter, Google-omdömen och offertflöde är uppdaterade.
+
+LADDA UPP HELA PAKETET
+index.html, alla undersidor, assets, styles.css, script.js, favicon.svg, sitemapfilerna, robots.txt, .nojekyll och mapparna med äldre webbadresser ska följa med. Ladda inte bara upp index.html. Ingen installation behövs för att visa webbplatsen.
+
+GITHUB PAGES
+Publicera från grenen och mappen där index.html ligger. Relativa länkar fungerar även under en GitHub-projektadress. Vid slutlig lansering ska majek.se kopplas som egen domän i GitHub Pages och HTTPS aktiveras. Ändra inte mejlens MX-poster när webbplatsens DNS ändras.
+Ingen Git-push, DNS-ändring eller publicering av denna revision har gjorts.
+
+OFFERTFORMULÄRET – AKTIVERING KRÄVS
+Mottagare: info@majek.se. Formuläret använder FormSubmit eftersom GitHub Pages inte kan köra en mejlserver.
+1. Publicera sidan på den adress som ska användas.
+2. Skicka en tydligt märkt testförfrågan från den publicerade sidan. Första gången skickar FormSubmit ett aktiveringsmejl till info@majek.se. Majek måste bekräfta mottagaradressen. Kontrollera även skräpposten.
+3. Skicka sedan en NY testförfrågan med en liten bild och en PDF. Kontrollera att mejlet och båda bilagorna verkligen kommer fram och att Svara går till avsändarens mejladress. Testa också tack-sidan efter säkerhetskontrollen.
+4. Gör ett nytt leveranstest om domänen eller mottagaradressen ändras. Bevara mottagaren info@majek.se i kontakt.html och kopiorna under kontakta-oss-majek-bygg-entreprenad/index.html samt kontakta-oss/index.html.
+
+Formuläret tillåter JPG, PNG, WebP och PDF, upp till 3 filer och totalt 8 MB. Inga hemliga nycklar ligger i koden. reCAPTCHA hos FormSubmit är aktiverad och honeypotfält finns. Lokal förhandsvisning visar ett testmeddelande och skickar inga mejl.
+Majek ska godkänna FormSubmit som leverantör för förfrågningar och bilagor, inklusive dataskyddsvillkoren. Integritetssidan beskriver tjänsten. Direkt mejl och telefon finns kvar som alternativ.
+Aktivering, faktisk mejlleverans och bilageleverans har INTE verifierats. Ingen aktiverings- eller testförfrågan har skickats till Majek under arbetet.
+
+GOOGLE OCH BEFINTLIGA WEBBADRESSER
+Canonical-adresser och sitemap är för https://majek.se. Viktiga befintliga adresser har egna HTML-filer och fortsätter därför fungera även på GitHub Pages:
+/om-majek/
+/entreprenad-goteborg/
+/bygg-service/
+/underentreprenad/
+/kontakta-oss-majek-bygg-entreprenad/
+Även /kontakta-oss/, /byggforetag-goteborg-2/ och tidigare projektadresser finns kvar med relevant innehåll.
+Det är avsiktligt att HTML-filer och motsvarande äldre adresser delar canonical. Äldre webbadresser serverar innehåll direkt, utan beroende av JavaScript-omdirigeringar. GitHub Pages använder INTE .htaccess eller _redirects.
+
+FÖRE OCH EFTER LANSERING
+Spara den befintliga webbplatsen innan den ersätts. Behåll majek.se som permanent domän. Säkerställ att eventuella befintliga Google Search Console-verifieringar behålls i DNS eller verifieringsfiler; inga sådana uppgifter har tillhandahållits här.
+Efter bytet: kontrollera de äldre adresserna på majek.se, skicka in https://majek.se/sitemap.xml i Search Console och följ indexering/404-fel. Kontrollera eventuella ytterligare landningssidor från Search Console som inte finns i den offentliga webbplatskartan. Placering och oförändrad indexering hos Google kan aldrig garanteras.
+
+OMDÖMEN OCH FÖRETAGSUPPGIFTER
+Google-betyg kontrollerat direkt på Google Maps 26 november 2026: 4,6 av 5 från 16 recensioner. Datum anges på sidan. Detta är en statisk presentation med länk till Google, inte en automatiskt uppdaterad widget. Uppdatera siffra, antal och datum när betyget ändras.
+Kundcitat kommer från Google-omdömen som Majek redan publicerat. Inga påhittade recensioner, partnerlogotyper eller stjärnbetyg har lagts till.
+Över 30 års samlad erfarenhet, AMA Hus, BAS-P/BAS-U och försäkring presenteras enligt kundens uppgifter och befintliga webbplats. Ställningsutbildning upp till 9 meter finns i Majeks publicerade material. Inga påståenden om särskild el- eller våtrumsbehörighet har lagts till.
+Majek bör bekräfta beskrivningarna av respektive projekt och att utbildnings- och försäkringsuppgifter är aktuella vid slutgodkännandet.
+
+NYA REFERENSPROJEKT
+Se redigering/LAGG-TILL-PROJEKT.md. Projektuppgifterna ligger samlat i projekt.json. Ett litet redigeringsskript skapar färdiga HTML-sidor och uppdaterar översikt och sitemap. Den publicerade sidan kräver varken Python eller databas.
+
+KONTROLLER
+Lokala länkar, bilder, ankarlänkar, metadata och strukturerade data har kontrollerats. Mobilmeny, projektfilter, bildförstoring och formulärvalidering har testats i webbläsare. Granskning i 320, 390, 768 och 1440 pixlars bredd. Faktisk extern formulärleverans och DNS/Google efter publicering måste slutkontrolleras enligt ovan.

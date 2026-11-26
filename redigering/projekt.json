@@ -1,0 +1,122 @@
+[
+  {
+    "slug": "kok",
+    "title": "Köksmontering",
+    "place": "Kök & inredning",
+    "category": "interior",
+    "summary": "Kök med ljusa fronter, träinredning och köksö. Fotografiet visar ett färdigställt kök ur Majeks egna projekt.",
+    "scope": "Köksmontering.",
+    "photos": [
+      "kok"
+    ]
+  },
+  {
+    "slug": "altan",
+    "title": "Altan & skärmtak",
+    "place": "Utemiljö",
+    "category": "ute",
+    "summary": "Trädäck intill huset med plats för utemöbler och en del under tak. Bilderna visar uteplatsen och Majeks medarbetare på plats.",
+    "scope": "Altanbyggnation och snickeriarbeten.",
+    "photos": [
+      "altan",
+      "altan-hisingen",
+      "team"
+    ]
+  },
+  {
+    "slug": "badrum",
+    "title": "Badrumsrenovering i Härryda",
+    "place": "Härryda",
+    "category": "interior",
+    "summary": "Badrum med mörka ytor, glasad dusch och inredning i trä. Två vinklar visar det färdiga rummet.",
+    "scope": "Badrumsrenovering.",
+    "photos": [
+      "badrum",
+      "badrum-harryda-detalj"
+    ]
+  },
+  {
+    "slug": "bygg",
+    "title": "Tillbyggnad under arbete",
+    "place": "Landvetter",
+    "category": "bygg",
+    "summary": "Bilder från ett byggprojekt i Landvetter. Här syns trästomme, takarbete och ställning under genomförandet.",
+    "scope": "Tillbyggnation och byggarbeten.",
+    "photos": [
+      "tillbyggnad",
+      "tak-landvetter",
+      "tak-arbete",
+      "byggplats"
+    ]
+  },
+  {
+    "slug": "pergola",
+    "title": "Pergola med spaljé",
+    "place": "Utemiljö",
+    "category": "ute",
+    "summary": "Fristående träkonstruktion med spaljé och sittplats. Bilderna visar konstruktionen från flera håll.",
+    "scope": "Byggnation av pergola.",
+    "photos": [
+      "pergola",
+      "pergola-sida",
+      "pergola-detalj"
+    ]
+  },
+  {
+    "slug": "altan-torslanda",
+    "title": "Altan i Torslanda",
+    "place": "Torslanda",
+    "category": "ute",
+    "summary": "En ny altan längs en tegelfasad. Här visas både arbetet med trädäcket och den färdiga ytan.",
+    "scope": "Altanbyggnation.",
+    "photos": [
+      "altan-torslanda",
+      "altan-arbete"
+    ]
+  },
+  {
+    "slug": "kok-kungalv",
+    "title": "Köksmontering i Kungälv",
+    "place": "Kungälv",
+    "category": "interior",
+    "summary": "Ett kök med vita fronter och grå bänkskiva. Bilden kommer från Majeks dokumentation av köksmontering i Kungälv.",
+    "scope": "Montering av köksinredning.",
+    "photos": [
+      "kok-kungalv"
+    ]
+  },
+  {
+    "slug": "dorrmontage",
+    "title": "Dörrmontage",
+    "place": "Byggservice",
+    "category": "bygg",
+    "summary": "Dörrar monterade i en invändig korridor. Ett exempel på byggservice i större lokaler.",
+    "scope": "Montering av dörrar.",
+    "photos": [
+      "dorrmontage"
+    ]
+  },
+  {
+    "slug": "fasad",
+    "title": "Fasadrenovering i Gråbo",
+    "place": "Gråbo",
+    "category": "bygg",
+    "summary": "Fasadrenovering dokumenterad på Majeks befintliga webbplats. Bilden visar byggnaden från utsidan.",
+    "scope": "Fasadrenovering.",
+    "photos": [
+      "fasad"
+    ]
+  },
+  {
+    "slug": "uteplats",
+    "title": "Pergola vid gård",
+    "place": "Utemiljö",
+    "category": "ute",
+    "summary": "En pergola som ramar in en uteplats intill bebyggelsen. Bilderna visar träkonstruktionen från två håll.",
+    "scope": "Byggnation av pergola och tillhörande träkonstruktion.",
+    "photos": [
+      "uteplats",
+      "uteplats-sida"
+    ]
+  }
+]
